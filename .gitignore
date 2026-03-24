@@ -1,0 +1,58 @@
+# =========================================================
+# Node.js / React+Vite (TaskFlow.Web)
+# =========================================================
+node_modules/
+dist/
+dist-ssr/
+*.local
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================================================
+# .NET Core / C# (Backend)
+# =========================================================
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio / Rider
+.vs/
+.idea/
+.vscode/
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]uild/
+bld/
+[Bb]inaries/
+
+# NuGet Packages
+packages/
+*.nupkg
+
+# Environments
+appsettings.Development.json
+appsettings.Local.json
+
+# Cache
+.DS_Store
+Thumbs.db
+
+# Any other log files
+*.log
